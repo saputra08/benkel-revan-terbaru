@@ -1,0 +1,6 @@
+{
+  "name": "AUTORA — Sistem Manajemen Bengkel",
+  "description": "Aplikasi manajemen operasional bengkel, antrean servis, pelanggan, mekanik, portal booking pelanggan, dan laporan keuangan berbasis Vite & Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

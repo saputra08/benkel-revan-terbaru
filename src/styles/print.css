@@ -1,0 +1,36 @@
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .sidebar,
+  .topbar,
+  .role-banner,
+  .workspace-content,
+  .modal-head,
+  .modal-actions,
+  .toast-region,
+  .btn {
+    display: none !important;
+  }
+
+  .modal-backdrop {
+    position: static;
+    display: block !important;
+    background: none;
+    padding: 0;
+    backdrop-filter: none;
+  }
+
+  .modal {
+    box-shadow: none;
+    border: 0;
+    width: 100%;
+    max-height: none;
+    padding: 0;
+  }
+
+  .receipt-sheet {
+    border: 1px solid #cbd5e1;
+  }
+}
